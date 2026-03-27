@@ -1,0 +1,487 @@
+<?php
+namespace FME_PAR\Core\Woo;
+
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly
+}
+
+class WooDefaults {
+	/**
+	 * Default configuration settings for the Save & Share Cart functionality
+	 *
+	 * This class contains the default configuration values, labels, descriptions
+	 * and input types for all settings related to the Save & Share Cart module.
+	 * Settings are organized into sections like general settings, button settings etc.
+	 *
+	 * @package EXT_SASC
+	 * @subpackage App
+	 * @since 1.0.0
+	 */
+	public static function getDefaults() {
+		// echo "<br/>getDefaults called<br/>";
+		return \FME_PAR\Etc\Configs::getDefaults();
+		return $ext_sacs_settings;
+	}
+
+
+	/**
+	 * Gets the default values from settings
+	 * Purpose: Extracts and returns just the values from the default settings array
+	 */
+	public static function getDefaultsValues() {
+
+		/** Don't remove this code
+		 * This is the format returned by extractValues()
+		 */
+		$sample_returned_values = array(
+			'general_settings' => array(
+				'activate_save_share_cart' => array(
+					'value' => true,
+				),
+				'text3' => array(
+					'value' => 'Save Cart',
+				),
+				'background_color3' => array(
+					'value' => '#FF0000',
+				),
+			),
+			'save_cart_button_settings' => array(
+				'activate_button' => array(
+					'value' => true,
+				),
+				'text' => array(
+					'value' => 'Save Cart',
+				),
+				'background_color' => array(
+					'value' => '#FF0000',
+				),
+				'hover_background_color' => array(
+					'value' => '#333333',
+				),
+				'text_color' => array(
+					'value' => '#333333',
+				),
+				'hover_text_color' => array(
+					'value' => '#FFFFFF',
+				),
+				'border_radius' => array(
+					'value' => true,
+				),
+			),
+			'share_cart_button_settings' => array(
+				'activate_button' => array(
+					'value' => true,
+				),
+				'text' => array(
+					'value' => 'Share Cart',
+				),
+				'background_color' => array(
+					'value' => '#FFFFFF',
+				),
+				'hover_background_color' => array(
+					'value' => '#333333',
+				),
+				'text_color' => array(
+					'value' => '#333333',
+				),
+				'hover_text_color' => array(
+					'value' => '#FFFFFF',
+				),
+				'border_radius' => array(
+					'value' => '10px 10px 10px 10px',
+				),
+			),
+			'popup_options' => array(
+				'save_cart_popup' => array(
+					'heading_text' => array(
+						'value' => 'Save Your Cart',
+					),
+					'wrapper_background_color' => array(
+						'value' => 'rgba(0,0,0,0.6)',
+					),
+					'header_background_color' => array(
+						'value' => '#FFFFFF',
+					),
+					'header_text_color' => array(
+						'value' => '#333333',
+					),
+					'body_background_color' => array(
+						'value' => '#FFFFFF',
+					),
+					'body_text_color' => array(
+						'value' => '#333333',
+					),
+					'border_radius' => array(
+						'value' => '10px 10px 10px 10px',
+					),
+					'animation' => array(
+						'value' => 'fade-in',
+					),
+				),
+			),
+			'share_options' => array(
+				'platform_buttons' => array(
+					'facebook' => array(
+
+						'text' => array(
+							'value' => 'Facebook',
+						),
+						'icon' => array(
+							'value' => 'https://cdn.icon-icons.com/icons2/642/PNG/512/facebook_icon-icons.com_59205.png',
+						),
+					),
+
+					'x' => array(
+						'text' => array(
+							'value' => 'X',
+						),
+						'icon' => array(
+							'value' => 'https://upload.wikimedia.org/wikipedia/commons/5/57/X_logo_2023_%28white%29.png',
+						),
+					),
+					'instagram' => array(
+						'text' => array(
+							'value' => 'Instagram',
+						),
+						'icon' => array(
+							'value' => 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png',
+						),
+					),
+					'whatsapp' => array(
+						'text' => array(
+							'value' => 'WhatsApp',
+						),
+						'icon' => array(
+							'value' => 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/767px-WhatsApp.svg.png',
+						),
+					),
+				),
+
+				'share_text' => array(
+					'value' => 'Recover your cart',
+				),
+			),
+		);
+
+		$values = static::extractValues( static::getDefaults() );
+		// $values = extractValuesCustom( getDefaults() );
+
+		// echo "<br/>values called<br/>";
+		// echo "<br/>values: <pre>";
+		// print_r($values);
+		// echo "<br/>";
+		// die();
+
+		return $values;
+	}
+
+	/**
+	 * Updates default settings with new values
+	 * Purpose: Takes new values and injects them into the default settings structure
+	 *
+	 * @param array $values The new values to inject
+	 * @return array Updated settings array
+	 */
+	public static function getRenderableSettings( $values ) {
+
+		// $pathsFromValues = traverseFromValus( $values );
+
+		/**Don't remove this code
+		 * This is the format returned by traverseFromValues()
+		 */
+		$sample_PathsFromValues = array(
+			'general_settings.activate_save_share_cart' => true,
+			'save_cart_button_settings.activate_button' => true,
+			'save_cart_button_settings.text' => 'Save Cart',
+			'save_cart_button_settings.background_color' => '#FFFFFF',
+			'save_cart_button_settings.hover_background_color' => '#333333',
+			'save_cart_button_settings.text_color' => '#333333',
+			'save_cart_button_settings.hover_text_color' => '#FFFFFF',
+			'save_cart_button_settings.border_radius' => true,
+			'share_cart_button_settings.activate_button' => true,
+			'share_cart_button_settings.text' => 'Share Cart',
+			'share_cart_button_settings.background_color' => '#FFFFFF',
+			'share_cart_button_settings.hover_background_color' => '#333333',
+			'share_cart_button_settings.text_color' => '#333333',
+			'share_cart_button_settings.hover_text_color' => '#FFFFFF',
+			'share_cart_button_settings.border_radius' => '10px 10px 10px 10px',
+			'popup_options.save_cart_popup.heading_text' => 'Save Your Cart',
+			'popup_options.save_cart_popup.wrapper_background_color' => 'rgba(0,0,0,0.6)',
+			'popup_options.save_cart_popup.header_background_color' => '#FFFFFF',
+			'popup_options.save_cart_popup.header_text_color' => '#333333',
+			'popup_options.save_cart_popup.body_background_color' => '#FFFFFF',
+			'popup_options.save_cart_popup.body_text_color' => '#333333',
+			'popup_options.save_cart_popup.border_radius' => '10px 10px 10px 10px',
+			'popup_options.save_cart_popup.animation' => 'fade-in',
+			'share_options.platform_buttons.facebook.text' => 'Facebook',
+			'share_options.platform_buttons.facebook.icon' => 'https://cdn.icon-icons.com/icons2/642/PNG/512/facebook_icon-icons.com_59205.png',
+			'share_options.platform_buttons.x.text' => 'X',
+			'share_options.platform_buttons.x.icon' => 'https://upload.wikimedia.org/wikipedia/commons/5/57/X_logo_2023_%28white%29.png',
+			'share_options.platform_buttons.instagram.text' => 'Instagram',
+			'share_options.platform_buttons.instagram.icon' => 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/2048px-Instagram_icon.png',
+			'share_options.platform_buttons.whatsapp.text' => 'WhatsApp',
+			'share_options.platform_buttons.whatsapp.icon' => 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/767px-WhatsApp.svg.png',
+			'share_options.share_text' => 'Recover your cart Testtt',
+		);
+
+		$pathsFromValues = static::traverse( $values );
+
+		// echo "<br/>getRenderableSettings called<br/>";
+		// echo "<br/>pathsFromValues: <pre>";
+		// print_r($pathsFromValues);
+		// echo "<br/>";
+		// die();
+
+		/**This will return the Full default settings wiht
+		 * values passed in $pathsFromValues
+		 * */
+		$renderableArray = static::injectValue( static::getDefaults(), $pathsFromValues, $values );
+
+		// echo "<br/>renderableArray called<br/>";
+		// echo "<br/>renderableArray: <pre>";
+		// print_r($renderableArray);
+		// echo "<br/>";
+		// die();
+
+		return $renderableArray;
+	}
+
+	/**
+	 * Flattens a nested array into dot notation paths
+	 * Purpose: Converts nested settings array into flat array with dot-separated keys
+	 *
+	 * @param array  $array The array to traverse
+	 * @param string $path Current path
+	 * @param array  $paths Reference to store paths
+	 * @return array Flattened array with dot notation paths
+	 */
+	public static function traverse( $array, $path = '', &$paths = array() ) {
+		if ( ! is_array( $array ) ) {
+			return $paths;
+		}
+
+		foreach ( $array as $key => $value ) {
+			if ( ! is_string( $key ) && ! is_numeric( $key ) ) {
+				continue;
+			}
+
+			$currentPath = $path ? $path . '.' . $key : $key;
+
+			if ( is_array( $value ) ) {
+				if ( isset( $value['value'] ) ) {
+					$paths[ $currentPath ] = $value['value'];
+				} else {
+					 static::traverse( $value, $currentPath, $paths );
+				}
+			}
+		}
+		return $paths;
+	}
+	/**
+	 * Flattens a values array into dot notation paths
+	 * Purpose: Similar to traverse() but specifically for value arrays
+	 *
+	 * @param array  $array The array to traverse
+	 * @param string $path Current path
+	 * @param array  $paths Reference to store paths
+	 * @return array Flattened array with dot notation paths
+	 */
+	public function traverseFromValus( $array, $path = '', &$paths = array() ) {
+		foreach ( $array as $key => $value ) {
+			$currentPath = $path ? $path . '.' . $key : $key;
+
+			if ( is_array( $value ) ) {
+				 static::traverseFromValus( $value, $currentPath, $paths );
+			} else {
+				$paths[ $currentPath ] = $value;
+			}
+		}
+		return $paths;
+	}
+
+	/**
+	 * Extracts values from settings array
+	 * Purpose: Creates a new array containing only the value fields from settings
+	 *
+	 * @param array $settings The settings array to extract from
+	 * @return array Array containing only values
+	 */
+	public static function extractValues( $settings ) {
+
+		$values = array();
+
+		$extractRecursive = function ( $array ) use ( &$extractRecursive ) {
+			if ( isset( $array['value'] ) ) {
+				// return $array['value'];
+				return array( 'value' => $array['value'] );
+			}
+
+			$result = array();
+			foreach ( $array as $key => $item ) {
+				if ( is_array( $item ) ) {
+					$result[ $key ] = $extractRecursive( $item );
+				}
+			}
+			return $result;
+		};
+
+		foreach ( $settings as $section_key => $section ) {
+			$values[ $section_key ] = $extractRecursive( $section );
+		}
+
+		return $values;
+	}
+
+
+
+	/** Works similar to extractValues and is working
+	 */
+	public static function extractValuesCustom( $settings ) {
+
+		$newSettings = array();
+		 static::recurisiveSettings( $settings, $newSettings );
+		return $newSettings;
+	}
+
+	/**Recursive methods */
+	public static function recurisiveSettings( $settings, &$newSettings ) {
+
+		foreach ( $settings as $section_key => $section ) {
+
+			if ( is_array( $section ) ) {
+
+				if ( isset( $section['value'] ) ) {
+
+					$newSettings[ $section_key ]['value'] = $section['value'];
+
+				} else {
+					$newSettings[ $section_key ] = static::extractValuesCustom( $section );
+				}
+			}
+		}
+
+		return $newSettings;
+	}
+
+	/**
+	 * Injects values into default settings
+	 * Purpose: Updates the default settings array with new values while maintaining structure
+	 *
+	 * @param array $defaults Original defaults array
+	 * @param array $paths Flattened paths array
+	 * @param array $values New values to inject
+	 * @return array Updated defaults array
+	 */
+	public static function injectValue( $defaults, $paths, $values ) {
+		$updatedDefaults = $defaults;
+		foreach ( $paths as $path => $value ) {
+			$pathParts = explode( '.', $path );
+			$sectionKey = $pathParts[0];
+
+			// Only proceed if section exists in defaults
+			if ( isset( $defaults[ $sectionKey ] ) ) {
+				$current = &$values;
+
+				foreach ( $pathParts as $key ) {
+					if ( ! isset( $current[ $key ] ) ) {
+						$current[ $key ] = array();
+					}
+					$current = &$current[ $key ];
+				}
+
+				$current = array( 'value' => $value );
+
+				// Update the defaults array with the new value
+				$defaultCurrent = &$updatedDefaults;
+
+				foreach ( $pathParts as $key ) {
+					if ( ! isset( $defaultCurrent[ $key ] ) ) {
+						$defaultCurrent[ $key ] = array();
+					}
+					$defaultCurrent = &$defaultCurrent[ $key ];
+				}
+				$defaultCurrent['value'] = $value;
+			}
+		}
+
+		return $updatedDefaults;
+	}
+
+
+	public function injectValue_( $defaults, $paths, $values ) {
+		// echo "<pre>";
+		// echo "<br/> Defaluts: <br/>";
+		// print_r($defaults);
+		// echo "<br/> paths: <br/>";
+		// print_r($paths);
+		// echo "<br/> values: <br/>";
+		// print_r($values);
+		// echo "</pre>";
+		// die();
+
+		$updatedDefaults = $defaults;
+		// _ with variable denotes that these are sample values
+		foreach ( $paths as $path => $value ) {
+			$path_ = 'share_cart_button_settings.hover_background_color';
+
+			// what i want is that to have a key like [share_cart_button_settings][hover_background_color]
+			// so i can access it like $values['share_cart_button_settings']['hover_background_color']
+			// and assign this to $defaults['share_cart_button_settings']['hover_background_color']['value]
+
+			$pathParts = explode( '.', $path );
+			$current = &$values;
+
+			foreach ( $pathParts as $key ) {
+				if ( ! isset( $current[ $key ] ) ) {
+					$current[ $key ] = array();
+				}
+				$current = &$current[ $key ];
+			}
+
+			$current = array( 'value' => $value );
+
+			// Update the defaults array with the new value
+			$defaultCurrent = &$updatedDefaults;
+
+			foreach ( $pathParts as $key ) {
+				if ( ! isset( $defaultCurrent[ $key ] ) ) {
+					$defaultCurrent[ $key ] = array();
+				}
+				$defaultCurrent = &$defaultCurrent[ $key ];
+			}
+			$defaultCurrent['value'] = $value;
+
+		}
+
+		return $updatedDefaults;
+	}
+
+
+
+
+	public static function extractValues__( $settings ) {
+		$values = array();
+
+		function extractRecursive( $array ) {
+			if ( isset( $array['value'] ) ) {
+				// return $array['value'];
+				return array( 'value' => $array['value'] );
+			}
+
+			$result = array();
+			foreach ( $array as $key => $item ) {
+				if ( is_array( $item ) ) {
+					$result[ $key ] = extractRecursive( $item );
+				}
+			}
+			return $result;
+		}
+
+		foreach ( $settings as $section_key => $section ) {
+			$values[ $section_key ] = extractRecursive( $section );
+		}
+
+		return $values;
+	}
+}

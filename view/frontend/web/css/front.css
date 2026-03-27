@@ -1,0 +1,389 @@
+/* DataTables - Points History */
+#fme-par-points-history-table_length {
+  margin-bottom: 10px;
+}
+
+/* Points and Rewards - General Settings Frontend */
+.fme-par-product-points-message {
+  margin: 10px 0;
+  padding: 8px 12px;
+  background: #f0f9ff;
+  border-left: 4px solid #0ea5e9;
+  font-size: 14px;
+}
+
+/* Cart/Checkout points notice – interactive layout structure */
+.fme-par-cart-points-block,
+.fme-par-checkout-points-block {
+  margin: 20px 0;
+  padding: 0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.2s ease;
+  overflow: hidden;
+}
+
+.fme-par-cart-points-block:hover,
+.fme-par-checkout-points-block:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+}
+
+/* Entrance animation */
+.fme-par-cart-points-block.fme-par-block-visible,
+.fme-par-checkout-points-block.fme-par-block-visible {
+  animation: fme-par-block-in 0.4s ease-out forwards;
+}
+
+@keyframes fme-par-block-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fme-par-cart-points-block:hover.fme-par-block-visible,
+.fme-par-checkout-points-block:hover.fme-par-block-visible {
+  transform: translateY(-2px);
+}
+
+.fme-par-cart-points-block:focus-within,
+.fme-par-checkout-points-block:focus-within {
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+}
+
+.fme-par-cart-points-block.fme-par-block-success,
+.fme-par-checkout-points-block.fme-par-block-success {
+  animation: fme-par-success-pulse 0.6s ease-out;
+}
+
+@keyframes fme-par-success-pulse {
+  0%, 100% { box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12); }
+  50% { box-shadow: 0 8px 24px rgba(5, 150, 105, 0.35); }
+}
+
+/* Header row: icon + title + balance pills */
+.fme-par-notice-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  flex-shrink: 0;
+}
+
+.fme-par-points-icon {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.12);
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1;
+  transition: transform 0.25s ease, background 0.2s ease;
+}
+
+.fme-par-cart-points-block:hover .fme-par-points-icon,
+.fme-par-checkout-points-block:hover .fme-par-points-icon {
+  transform: scale(1.08);
+}
+
+.fme-par-notice-header-inner {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.fme-par-notice-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.fme-par-points-meta {
+  margin: 0;
+  font-size: 12px;
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.fme-par-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.14);
+  font-weight: 600;
+  font-size: 12px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.fme-par-pill:hover {
+  background: rgba(15, 23, 42, 0.2);
+  transform: scale(1.03);
+}
+
+.fme-par-pill-soft {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Main content area */
+.fme-par-points-content {
+  padding: 0 18px 18px;
+  padding-top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Earning section */
+.fme-par-notice-earning {
+  padding-top: 4px;
+}
+
+.fme-par-cart-earning-msg,
+.fme-par-checkout-earning-msg {
+  margin: 0;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* Redemption section – message + form */
+.fme-par-notice-redemption {
+  padding-top: 12px;
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.fme-par-cart-redemption-msg,
+.fme-par-checkout-redemption-msg {
+  margin: 0 0 14px 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* Form structure: label above, then actions row */
+.fme-par-redeem-form {
+  margin: 0;
+}
+
+.fme-par-redeem-row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fme-par-redeem-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.fme-par-redeem-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+}
+
+.fme-par-redeem-form .fme-par-points-input {
+  width: 120px;
+  min-width: 100px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, outline 0.2s ease;
+}
+
+.fme-par-redeem-form .fme-par-points-input:focus {
+  outline: 2px solid rgba(15, 23, 42, 0.35);
+  outline-offset: 2px;
+}
+
+.fme-par-input-hint {
+  font-size: 12px;
+  color: rgba(15, 23, 42, 0.6);
+  font-weight: 500;
+}
+
+.fme-par-redeem-buttons {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.fme-par-redeem-form .fme-par-redeem-btn {
+  transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.fme-par-redeem-form .fme-par-redeem-btn.fme-par-btn-primary:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+}
+
+.fme-par-redeem-form .fme-par-redeem-btn:not(:disabled):active {
+  transform: translateY(0);
+}
+
+.fme-par-redeem-form .fme-par-redeem-btn:focus-visible {
+  outline: 2px solid rgba(15, 23, 42, 0.5);
+  outline-offset: 2px;
+}
+
+.fme-par-points-feedback {
+  margin: 12px 0 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.fme-par-points-feedback.fme-par-feedback-visible {
+  animation: fme-par-feedback-in 0.3s ease-out;
+}
+
+@keyframes fme-par-feedback-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fme-par-points-feedback.success {
+  color: #059669;
+}
+
+.fme-par-points-feedback.error {
+  color: #dc2626;
+}
+
+/* Min required message section */
+.fme-par-notice-min-required {
+  padding-top: 12px;
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.fme-par-cart-min-required,
+.fme-par-checkout-min-required {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #64748b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fme-par-cart-points-block,
+  .fme-par-checkout-points-block,
+  .fme-par-points-icon,
+  .fme-par-pill,
+  .fme-par-redeem-form .fme-par-points-input,
+  .fme-par-redeem-form .fme-par-redeem-btn,
+  .fme-par-points-feedback {
+    transition: none;
+  }
+  .fme-par-cart-points-block:hover,
+  .fme-par-checkout-points-block:hover {
+    transform: none;
+  }
+  .fme-par-cart-points-block.fme-par-block-visible,
+  .fme-par-checkout-points-block.fme-par-block-visible {
+    animation: none;
+    opacity: 1;
+  }
+  .fme-par-cart-points-block.fme-par-block-success,
+  .fme-par-checkout-points-block.fme-par-block-success {
+    animation: none;
+  }
+  .fme-par-points-feedback.fme-par-feedback-visible {
+    animation: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .fme-par-notice-header {
+    padding: 14px 16px;
+  }
+
+  .fme-par-points-content {
+    padding: 0 16px 16px;
+  }
+
+  .fme-par-points-icon {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+
+  .fme-par-notice-title {
+    font-size: 16px;
+  }
+
+  .fme-par-redeem-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .fme-par-redeem-form .fme-par-points-input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .fme-par-redeem-buttons {
+    flex-wrap: nowrap;
+  }
+
+  .fme-par-redeem-buttons .fme-par-redeem-btn {
+    flex: 1;
+  }
+}
+
+.fme-par-my-account-points {
+  margin-bottom: 20px;
+}
+
+.fme-par-points-balance-card {
+  padding: 15px 20px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 6px;
+}
+
+.fme-par-points-message {
+  margin: 0 0 5px 0;
+  font-weight: 600;
+}
+
+.fme-par-points-value {
+  margin: 0;
+  font-size: 14px;
+  color: #15803d;
+}
+
+.fme-par-points-history .points-earned {
+  color: #059669;
+}
+
+.fme-par-points-history .points-spent {
+  color: #dc2626;
+}

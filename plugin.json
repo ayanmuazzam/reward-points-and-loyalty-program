@@ -1,0 +1,13 @@
+{
+    "label": {
+        "en": "Points and Rewards for WooCommerce"
+    },
+    "version": "1.0.0",
+    "author": "FME, Inc.",
+    "copyright": "(c) by FME, Inc.",
+    "license": "proprietary",
+    "namespace": "FME_PAR",
+    "description": {
+        "en": "A plugin to add points and rewards functionality to your WooCommerce store."
+    }
+}
