@@ -24,7 +24,7 @@ $has_balance = is_user_logged_in() && $user_balance > 0;
 			<span>★</span>
 		</div>
 		<div class="fme-par-notice-header-inner">
-			<h3 class="fme-par-notice-title"><?php esc_html_e( 'Rewards', 'reward-points-and-loyalty-program' ); ?></h3>
+			<span class="fme-par-notice-title"><?php esc_html_e( 'Rewards', 'reward-points-and-loyalty-program' ); ?></span>
 			<?php if ( $has_balance ) : ?>
 				<div class="fme-par-points-meta">
 					<span class="fme-par-pill fme-par-pill-balance">

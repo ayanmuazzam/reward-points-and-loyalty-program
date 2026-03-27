@@ -163,7 +163,7 @@ class Plugin extends \FME_PAR\Core\BasePlugin {
 	 */
 	public static function boot() {
 		if ( null === self::$instance ) {
-			self::$instance = new self( 'Points and Rewards for WooCommerce', '1.0.0' );
+			self::$instance = new self( 'Reward Points and Loyalty Program', '1.0.0' );
 		}
 
 		return self::$instance;
@@ -239,7 +239,7 @@ class Plugin extends \FME_PAR\Core\BasePlugin {
 			'1.13.8'
 		);
 
-		$assetManager->createAdminAsset( 'admin.js', array( 'jquery'), true );
+		$assetManager->createAdminAsset( 'admin.js', array( 'jquery' ), true );
 		$assetManager->createAdminAsset( 'admin.css' );
 		$assetManager->createAdminAsset( 'ajax-utils.js', array( 'jquery' ), true );
 		$assetManager->createAdminAsset( 'utility-functions.js', array( 'jquery' ), true );
@@ -318,6 +318,8 @@ class Plugin extends \FME_PAR\Core\BasePlugin {
 		if ( '' === $radius ) {
 			$radius = '6px';
 		}
+
+		// Make Classes more specific to avoid theme overrides, and use !important as a last resort.
 
 		$selector = '.fme-par-cart-points-block .fme-par-redeem-form .fme-par-redeem-btn, .fme-par-checkout-points-block .fme-par-redeem-form .fme-par-redeem-btn';
 		$css     = sprintf(

@@ -1,4 +1,4 @@
-=== Points and Rewards for WooCommerce ===
+=== Reward Points and Loyalty Program ===
 
 Contributors: Extendons
 Tags: woocommerce, points, rewards, loyalty
@@ -13,7 +13,7 @@ Enhance your WooCommerce store with a comprehensive points and rewards system to
 
 == Description ==
 
-Points and Rewards for WooCommerce adds a full loyalty program to your store. Customers earn points for purchases and other actions, and can redeem points for discounts at cart and checkout. The plugin is configurable via a dedicated tab under WooCommerce → Settings and supports expiration, refund/cancellation handling, loyalty tiers, and email notifications.
+Reward Points and Loyalty Program adds a full loyalty program to your store. Customers earn points for purchases and other actions, and can redeem points for discounts at cart and checkout. The plugin is configurable via a dedicated tab under WooCommerce → Settings and supports expiration, refund/cancellation handling, loyalty tiers, and email notifications.
 
 = Key Features =
 
@@ -51,7 +51,7 @@ Points and Rewards for WooCommerce adds a full loyalty program to your store. Cu
   * My Account: points balance and optional “Points History” tab with full transaction log
 
 * **Admin**
-  * All settings under WooCommerce → Settings → Points and Rewards (General, Earning Actions, Expiration, Loyalty Tiers, Emails, Messages, Manage Points)
+  * All settings under WooCommerce → Settings → Reward Points and Loyalty Program (General, Earning Actions, Expiration, Loyalty Tiers, Emails, Messages, Manage Points)
   * Manage Points tab: global points log with filters (customer, date, type) and manual points adjustment per user
 
 = Technical Notes =
@@ -66,7 +66,7 @@ Points and Rewards for WooCommerce adds a full loyalty program to your store. Cu
 1. Ensure WooCommerce is installed and activated.
 2. Upload the plugin folder to `/wp-content/plugins/` or install via WordPress admin.
 3. Activate “Points and Rewards for WooCommerce” from the Plugins screen.
-4. Go to WooCommerce → Settings → Points and Rewards to configure earning rates, redemption, expiration, tiers, emails, and messages.
+4. Go to WooCommerce → Settings → Reward Points and Loyalty Program to configure earning rates, redemption, expiration, tiers, emails, and messages.
 5. Optionally use the “Manage Points” tab to view the points log and adjust user points manually.
 
 = After Activation =
@@ -109,4 +109,4 @@ If expiration is enabled, points expire after the configured period (e.g. 12 mon
 == Upgrade Notice ==
 
 = 1.0.0 =
-Initial release of Points and Rewards for WooCommerce.
+Initial release of Reward Points and Loyalty Program for WooCommerce.
